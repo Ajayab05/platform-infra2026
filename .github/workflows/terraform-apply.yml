@@ -1,4 +1,4 @@
-lname: Terraform Apply
+name: Terraform Apply
 
 on:
   push:
