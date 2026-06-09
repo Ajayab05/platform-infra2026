@@ -1,0 +1,11 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+*.pem
+*.key
+*.crt
+*.log
+.vscode/
+.idea/
